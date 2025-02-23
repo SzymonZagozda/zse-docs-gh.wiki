@@ -9,5 +9,5 @@ javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 javadoc *.java
 
-
-![javadoc](https://github.com/user-attachments/assets/850242d1-0c32-4f80-bccc-a861850c06e3)
+![komenda](https://github.com/user-attachments/assets/00da25a2-1b2b-4c7f-90d5-f322a917e01b)
+![javadoc](https://github.com/user-attachments/assets/bc773431-21a6-48f4-be62-059facb4367d)
