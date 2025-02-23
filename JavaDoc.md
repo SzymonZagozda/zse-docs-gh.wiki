@@ -8,3 +8,5 @@ JavaDoc jest dostarczany wraz z JDK przez firmę Oracle.
 javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 javadoc *.java
+
+![image](https://github.com/user-attachments/assets/a160d05f-8a6c-4f8c-82c8-724fd97e7931)
