@@ -9,4 +9,4 @@ javadoc [packages|source-files] [options][@files]
 javadoc MojaKlasa.java
 javadoc *.java
 
-![image](https://github.com/user-attachments/assets/a160d05f-8a6c-4f8c-82c8-724fd97e7931)
+![Zrzut ekranu 2025-02-23 152629](https://github.com/user-attachments/assets/dc30b090-3fc7-476d-bcb7-45916916b0f7)
