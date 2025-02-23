@@ -1,4 +1,4 @@
-#** KLASA 4TP Szymon Zagozda**
+# **SZYMON ZAGOZDA 4TP**
 
 * E-mail: szymon.zagozda@zsegw.pl
 * Phone: 789-456-123
